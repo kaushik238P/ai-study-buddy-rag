@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-google-genai
+faiss-cpu
+pymupdf
+python-dotenv
+google-generativeai
+Pillow
+pdfplumber
+pytesseract 
+pillow
+langchain-text-splitters
+qdrant-client
